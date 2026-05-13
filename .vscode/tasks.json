@@ -1,0 +1,81 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "🚀 Démarrer le serveur (php artisan serve)",
+            "type": "shell",
+            "command": "php artisan serve",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        },
+        {
+            "label": "📦 Installer les dépendances (composer install)",
+            "type": "shell",
+            "command": "composer install",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        },
+        {
+            "label": "🗃️ Exécuter les migrations (php artisan migrate)",
+            "type": "shell",
+            "command": "php artisan migrate",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        },
+        {
+            "label": "🌱 Seeder - Insérer les données de démo",
+            "type": "shell",
+            "command": "php artisan db:seed",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        },
+        {
+            "label": "🔗 Créer le lien storage (php artisan storage:link)",
+            "type": "shell",
+            "command": "php artisan storage:link",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        },
+        {
+            "label": "🔑 Générer la clé APP_KEY",
+            "type": "shell",
+            "command": "php artisan key:generate",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        },
+        {
+            "label": "🔄 Migrate Fresh + Seed (réinitialiser la BDD)",
+            "type": "shell",
+            "command": "php artisan migrate:fresh --seed",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        },
+        {
+            "label": "📋 INSTALLATION COMPLÈTE (première fois)",
+            "type": "shell",
+            "command": "composer install && php artisan key:generate && php artisan migrate --seed && php artisan storage:link && php artisan serve",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            }
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "recommendations": [
+        "bmewburn.vscode-intelephense-client",
+        "onecentlin.laravel-blade",
+        "ryannaddy.laravel-artisan",
+        "mikestead.dotenv",
+        "formulahendry.auto-rename-tag",
+        "esbenp.prettier-vscode"
+    ]
+}

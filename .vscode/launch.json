@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Laravel - php artisan serve",
+            "type": "php",
+            "request": "launch",
+            "runtimeArgs": [
+                "artisan",
+                "serve"
+            ],
+            "program": "${workspaceFolder}/artisan",
+            "cwd": "${workspaceFolder}",
+            "port": 8000,
+            "serverReadyAction": {
+                "pattern": "Development Server \\(http://([^\\)]+)\\) started",
+                "uriFormat": "http://%s",
+                "action": "openExternally"
+            }
+        }
+    ]
+}
